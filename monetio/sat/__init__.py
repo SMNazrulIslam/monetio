@@ -11,6 +11,7 @@ from . import (
     omps_nadir,
     tempo_l2,
     tropomi_l2_no2,
+    cris_l2_nh3,
 )
 
 __all__ = [
@@ -26,6 +27,7 @@ __all__ = [
     "nesdis_edr_viirs",
     "nesdis_eps_viirs",
     "nesdis_frp",
+    "cris_l2_nh3",
 ]
 
 __name__ = "sat"
